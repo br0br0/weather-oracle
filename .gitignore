@@ -1,0 +1,32 @@
+# secrets & credentials
+.env
+*.key
+*.pem
+*.secret
+/data/.secrets/
+**/*_pat*
+**/*token*
+**/*api_key*
+
+# data directory — contains trade logs, edge info, calibration snapshots
+data/
+
+# logs
+logs/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
